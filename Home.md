@@ -1,29 +1,28 @@
 # Play for Java
 ## <p>
  This is a Play application for first 5 chapters of Play For Java.
-+</p>
+</p>
  
-+<p>
+<p>
  How many hours did it take to complete?
  10 hours - Reading the book, watching the tutorial and class videos and working on the application.
-+</p>
+</p>
  
-+<p>
+<p>
  Which required and optional stories have you completed?
  
  - Making the product form with some data.
  - Accessing the form with help of the product description.
- -Adding new product, edit the products and submitting form.
+ - Adding new product, edit the products and submitting form.
  
-+</p>
+</p>
  
 -
-+</p>
+</p>
  GIF walkthrough of all required stories (using LiceCap) Added.
  </p>
  
  <p>
-Demo Link: <a href="https://github.com/Pradhnya/PlayJava/blob/master/demo/demo.gif"> <br> <br>
-</a>
+[Demo link:](https://github.com/Pradhnya/PlayJava/blob/master/demo/demo.gif)
 </p>
  
