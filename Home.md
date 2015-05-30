@@ -22,7 +22,7 @@
  GIF walkthrough of all required stories (using LiceCap) Added.
  </p>
  
- <p>
-[Demo link:](https://github.com/Pradhnya/PlayJava/blob/master/demo/demo.gif)
+ <p> Demo
+[link:](https://github.com/Pradhnya/PlayJava/blob/master/demo/demo.gif)
 </p>
  
